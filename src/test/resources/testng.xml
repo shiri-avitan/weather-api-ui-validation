@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="IMS Weather - API vs UI" verbose="1">
+    <test name="API">
+        <classes>
+            <class name="com.shiri.weather.tests.ForecastApiTests"/>
+        </classes>
+    </test>
+    <test name="API vs UI">
+        <classes>
+            <class name="com.shiri.weather.tests.ApiVsUiTests"/>
+        </classes>
+    </test>
+</suite>
